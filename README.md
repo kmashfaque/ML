@@ -2,8 +2,7 @@
 
 **Python notebooks for exploratory data analysis, regression, classification, clustering, and model evaluation.**
 
-A 22-notebook portfolio documenting end-to-end analytics workflows on tabular data. The work covers data-quality assessment, cleaning, feature engineering, exploratory analysis, model training, validation, and visualization. It demonstrates transferable data-analyst skills for operations-intensive industries, including shipping and terminal operations. **No shipping or terminal dataset is included in this repository.**
-
+A 22-notebook portfolio documenting end-to-end analytics workflows on tabular data. The work covers data-quality assessment, cleaning, feature engineering, exploratory analysis, model training, validation, and visualization. It demonstrates transferable data-analyst skills for operations-intensive industries, including shipping and terminal operations. 
 ## Overview
 
 - **Problem addressed:** converting raw, inconsistent tabular data into structured analysis and evidence-based model outputs.
